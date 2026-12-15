@@ -13,3 +13,5 @@ Files come from Epic's public CDN
 ```
 cargo build --release
 ```
+
+# I did this just to download the season more easily to my gameserver, I did it with AI in 30 minutes, design by Ducki67
