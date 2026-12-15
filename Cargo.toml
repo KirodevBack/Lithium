@@ -1,0 +1,15 @@
+[package]
+name = "lithium"
+authors = ["Metix"]
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+crossterm = "0.28"
+flate2 = "1"
+sha1 = "0.10"
+ureq = "2"
+
+[profile.release]
+lto = true
+strip = true
